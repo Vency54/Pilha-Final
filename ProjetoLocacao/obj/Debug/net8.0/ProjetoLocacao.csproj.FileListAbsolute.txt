@@ -1,0 +1,14 @@
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.AssemblyInfoInputs.cache
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.AssemblyInfo.cs
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\bin\Debug\net8.0\ProjetoLocacao.exe
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\bin\Debug\net8.0\ProjetoLocacao.deps.json
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\bin\Debug\net8.0\ProjetoLocacao.runtimeconfig.json
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\bin\Debug\net8.0\ProjetoLocacao.dll
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\bin\Debug\net8.0\ProjetoLocacao.pdb
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.dll
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\refint\ProjetoLocacao.dll
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.pdb
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ProjetoLocacao.genruntimeconfig.cache
+C:\Users\User\Documents\NELSO\ProjetoLocacao\ProjetoLocacao\obj\Debug\net8.0\ref\ProjetoLocacao.dll
